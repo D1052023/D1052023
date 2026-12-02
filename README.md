@@ -64,6 +64,42 @@ All my security work is academic, done in authorized environments with fictional
 
 ---
 
+## 📫 Contact
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=8B7E64&center=true&vCenter=true&width=620&height=40&lines=Open+to+cybersecurity+internships;Let%27s+talk+about+security;Pick+a+channel+below" alt="Contact"/>
+
+<table>
+<tr>
+<td align="center" width="220">
+<a href="https://www.linkedin.com/in/oscar-andres-sanchez-porras"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="72" height="72" alt="LinkedIn"/></a>
+<br/>
+<a href="https://www.linkedin.com/in/oscar-andres-sanchez-porras"><b>LinkedIn</b></a>
+<br/>
+<sub>Connect with me</sub>
+</td>
+<td align="center" width="220">
+<a href="mailto:paco.andres03@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="72" height="72" alt="Email"/></a>
+<br/>
+<a href="mailto:paco.andres03@gmail.com"><b>Email</b></a>
+<br/>
+<sub>Write to me</sub>
+</td>
+<td align="center" width="220">
+<a href="https://github.com/D1052023"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="72" height="72" alt="GitHub"/></a>
+<br/>
+<a href="https://github.com/D1052023"><b>GitHub</b></a>
+<br/>
+<sub>Follow my work</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
 ## 🗂️ Projects
 
 <table>
