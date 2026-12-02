@@ -268,9 +268,12 @@ A platform that automates the management and reassignment of academic schedules,
 
 <img src="https://skillicons.dev/icons?i=java&theme=dark" width="36" height="36" alt="java" title="java"/> <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="36" height="36" alt="spring" title="spring"/> <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="36" height="36" alt="mongodb" title="mongodb"/> <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="36" height="36" alt="redis" title="redis"/> <img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="36" height="36" alt="kafka" title="kafka"/> <img src="https://skillicons.dev/icons?i=react&theme=dark" width="36" height="36" alt="react" title="react"/> <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="36" height="36" alt="vite" title="vite"/> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="36" height="36" alt="tailwind" title="tailwind"/> <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="36" height="36" alt="aws" title="aws"/> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="36" height="36" alt="githubactions" title="githubactions"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="36" height="36" alt="Swagger" title="Swagger"/>
 
-A marketplace where customers publish tasks and providers carry them out, built as microservices with identity, trust and event-driven communication (Kafka, JWT, OAuth).
+A marketplace where customers publish tasks and providers carry them out, built as microservices that work together, including identity, payments and event-driven communication.
 
-<!-- TODO: add your contribution -->
+**My contribution**
+- **Payments repository**: the payments service of the platform.
+- **System diagrams**: architecture and design diagrams for the project.
+<!-- TODO: add specifics (payment provider, diagram types) if you want -->
 
 [📁 View on GitHub](https://github.com/OmniTask-TaskIt) · [▶️ Demo 1](https://youtu.be/5Z80SZYL6zQ) · [▶️ Demo 2](https://youtu.be/ewWqqmaDXDs)
 
