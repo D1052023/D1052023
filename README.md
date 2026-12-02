@@ -27,17 +27,87 @@
 
 | Area | Stack |
 |:--|:--|
-| **🔴 Offensive security** | <img src="https://skillicons.dev/icons?i=kali&theme=dark" width="48" height="48" alt="kali" title="kali"/> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="linux" title="linux"/> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="bash" title="bash"/><br><img src="https://img.shields.io/badge/Nmap-263A55?style=flat-square&logo=nmap&logoColor=white" alt="Nmap"/> <img src="https://img.shields.io/badge/OWASP%20ZAP-263A55?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP"/> <img src="https://img.shields.io/badge/curl-073551?style=flat-square&logo=curl&logoColor=white" alt="curl"/> |
-| **🧬 Reverse engineering** | <img src="https://img.shields.io/badge/Ghidra-8B7E64?style=flat-square" alt="Ghidra"/> <img src="https://img.shields.io/badge/GDB-8B7E64?style=flat-square&logo=gnu&logoColor=white" alt="GDB"/> <img src="https://img.shields.io/badge/objdump-8B7E64?style=flat-square&logo=gnu&logoColor=white" alt="objdump"/> <img src="https://img.shields.io/badge/readelf-8B7E64?style=flat-square&logo=gnu&logoColor=white" alt="readelf"/> <img src="https://img.shields.io/badge/strings-8B7E64?style=flat-square&logo=gnu&logoColor=white" alt="strings"/> |
-| **🤖 AI security** | <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="py" title="py"/> <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" height="48" alt="tensorflow" title="tensorflow"/> <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48" height="48" alt="sklearn" title="sklearn"/><br><img src="https://img.shields.io/badge/Promptfoo-1B5E4B?style=flat-square" alt="Promptfoo"/> <img src="https://img.shields.io/badge/Ollama-1B5E4B?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/LangChain4j-1B5E4B?style=flat-square&logo=langchain&logoColor=white" alt="LangChain4j"/> <img src="https://img.shields.io/badge/OWASP%20LLM%20Top%2010-1B5E4B?style=flat-square&logo=owasp&logoColor=white" alt="OWASP LLM Top 10"/> |
+| **🔴 Offensive security** | <img src="https://skillicons.dev/icons?i=kali&theme=dark" width="48" height="48" alt="kali" title="kali"/> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="linux" title="linux"/> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="bash" title="bash"/><br><img src="https://img.shields.io/badge/Nmap-263A55?style=for-the-badge&logo=radar&logoColor=white" alt="Nmap"/> <img src="https://img.shields.io/badge/OWASP%20ZAP-263A55?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/> <img src="https://img.shields.io/badge/curl-073551?style=for-the-badge&logo=curl&logoColor=white" alt="curl"/> <img src="https://img.shields.io/badge/Swagger-5C8D1A?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger"/> |
+| **🧬 Reverse engineering** | <img src="https://img.shields.io/badge/Ghidra-8B7E64?style=for-the-badge&logo=ghostery&logoColor=white" alt="Ghidra"/> <img src="https://img.shields.io/badge/GDB-8B7E64?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB"/> <img src="https://img.shields.io/badge/objdump-8B7E64?style=for-the-badge&logo=gnu&logoColor=white" alt="objdump"/> <img src="https://img.shields.io/badge/readelf-8B7E64?style=for-the-badge&logo=gnu&logoColor=white" alt="readelf"/> <img src="https://img.shields.io/badge/strings-8B7E64?style=for-the-badge&logo=gnu&logoColor=white" alt="strings"/> |
+| **🤖 AI security** | <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="py" title="py"/> <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" height="48" alt="tensorflow" title="tensorflow"/> <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48" height="48" alt="sklearn" title="sklearn"/><br><img src="https://img.shields.io/badge/Promptfoo-1B5E4B?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Promptfoo"/> <img src="https://img.shields.io/badge/Ollama-1B5E4B?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/LangChain4j-1B5E4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain4j"/> <img src="https://img.shields.io/badge/OWASP%20LLM%20Top%2010-1B5E4B?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP LLM Top 10"/> |
 | **💻 Languages** | <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="java" title="java"/> <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="py" title="py"/> <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="ts" title="ts"/> <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="js" title="js"/> <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="html" title="html"/> <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="css" title="css"/> <img src="https://skillicons.dev/icons?i=clojure&theme=dark" width="48" height="48" alt="clojure" title="clojure"/> <img src="https://skillicons.dev/icons?i=r&theme=dark" width="48" height="48" alt="r" title="r"/> |
 | **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48" height="48" alt="spring" title="spring"/> <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="nodejs" title="nodejs"/> <img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="express" title="express"/> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="fastapi" title="fastapi"/> <img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="flask" title="flask"/> <img src="https://skillicons.dev/icons?i=maven&theme=dark" width="48" height="48" alt="maven" title="maven"/> |
 | **🎨 Frontend & design** | <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="react" title="react"/> <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" height="48" alt="vite" title="vite"/> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="tailwind" title="tailwind"/> <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="figma" title="figma"/> |
 | **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="postgres" title="postgres"/> <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="mongodb" title="mongodb"/> <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" height="48" alt="redis" title="redis"/> |
 | **📨 Messaging** | <img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="48" height="48" alt="kafka" title="kafka"/> <img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="48" height="48" alt="rabbitmq" title="rabbitmq"/> |
-| **☁️ DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="git" title="git"/> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="github" title="github"/> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="githubactions" title="githubactions"/> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="docker" title="docker"/> <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48" height="48" alt="kubernetes" title="kubernetes"/> <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48" alt="azure" title="azure"/> <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="aws" title="aws"/> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="vercel" title="vercel"/> <img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" height="48" alt="nginx" title="nginx"/><br><img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> |
-| **📈 Quality & monitoring** | <img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" height="48" alt="prometheus" title="prometheus"/> <img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" height="48" alt="grafana" title="grafana"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" width="48" height="48" alt="SonarQube" title="SonarQube"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" title="Swagger"/> |
-| **🧰 Tools** | <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="postman" title="postman"/> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="vscode" title="vscode"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" title="Jira"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" width="48" height="48" alt="Slack" title="Slack"/><br><img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"/> <img src="https://img.shields.io/badge/Mercado%20Pago-009EE3?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago"/> |
+| **☁️ DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="git" title="git"/> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="github" title="github"/> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="githubactions" title="githubactions"/> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="docker" title="docker"/> <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48" height="48" alt="kubernetes" title="kubernetes"/> <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48" alt="azure" title="azure"/> <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="aws" title="aws"/> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="vercel" title="vercel"/> <img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" height="48" alt="nginx" title="nginx"/><br><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/> |
+| **📈 Quality & monitoring** | <img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" height="48" alt="prometheus" title="prometheus"/> <img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" height="48" alt="grafana" title="grafana"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" title="Swagger"/><br><img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/> |
+| **🧰 Tools** | <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="postman" title="postman"/> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="vscode" title="vscode"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" title="Jira"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" width="48" height="48" alt="Slack" title="Slack"/><br><img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/> <img src="https://img.shields.io/badge/Mercado%20Pago-009EE3?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago"/> |
+
+---
+
+## 💡 Skills
+
+<div align="center">
+
+### 🛡️ Security
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+<h2>🔎</h2>
+<b>Web & API recon</b><br/>
+<sub>Nmap · curl · OWASP ZAP</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>🔁</h2>
+<b>Retesting</b><br/>
+<sub>Verify that a fix really works</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>🧬</h2>
+<b>Reverse engineering</b><br/>
+<sub>ELF binaries · Ghidra · GDB</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>🤖</h2>
+<b>AI red teaming</b><br/>
+<sub>Prompt injection on LLMs and RAG</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%" valign="top">
+<h2>🗺️</h2>
+<b>Threat modeling</b><br/>
+<sub>Data flow diagrams (DFD)</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>📉</h2>
+<b>Risk analysis</b><br/>
+<sub>SLE · ARO · ALE</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>⚙️</h2>
+<b>DAST automation</b><br/>
+<sub>GitHub Actions pipelines</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h2>📝</h2>
+<b>Security reporting</b><br/>
+<sub>Technical reports with evidence</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 🧩 Soft skills & languages
+
+<img src="https://img.shields.io/badge/Analytical%20thinking-263A55?style=for-the-badge" alt="Analytical thinking"/>
+<img src="https://img.shields.io/badge/Problem%20solving-8B7E64?style=for-the-badge" alt="Problem solving"/>
+<img src="https://img.shields.io/badge/Teamwork-263A55?style=for-the-badge" alt="Teamwork"/>
+<img src="https://img.shields.io/badge/Continuous%20learning-8B7E64?style=for-the-badge" alt="Continuous learning"/>
+<img src="https://img.shields.io/badge/Adaptability-263A55?style=for-the-badge" alt="Adaptability"/>
+<img src="https://img.shields.io/badge/Responsibility-8B7E64?style=for-the-badge" alt="Responsibility"/>
+<img src="https://img.shields.io/badge/Spanish%20native-263A55?style=for-the-badge" alt="Spanish native"/>
+<img src="https://img.shields.io/badge/English%20basic-8B7E64?style=for-the-badge" alt="English basic"/>
+
+</div>
 
 ---
 
@@ -162,7 +232,7 @@ A recipe recommender with two AI models and a web application.
 ### 🔐 RAG Data Exfiltration
 **Attacks against an AI assistant · 2026**
 
-<img src="https://skillicons.dev/icons?i=java&theme=dark" width="36" height="36" alt="java" title="java"/> <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="36" height="36" alt="spring" title="spring"/> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="36" height="36" alt="postgres" title="postgres"/> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="36" height="36" alt="githubactions" title="githubactions"/> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="36" height="36" alt="docker" title="docker"/> <img src="https://img.shields.io/badge/LangChain4j-1B5E4B?style=flat-square&logo=langchain&logoColor=white" alt="LangChain4j"/> <img src="https://img.shields.io/badge/Ollama-212934?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="36" height="36" alt="java" title="java"/> <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="36" height="36" alt="spring" title="spring"/> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="36" height="36" alt="postgres" title="postgres"/> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="36" height="36" alt="githubactions" title="githubactions"/> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="36" height="36" alt="docker" title="docker"/> <img src="https://img.shields.io/badge/LangChain4j-1B5E4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain4j"/> <img src="https://img.shields.io/badge/Ollama-212934?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 
 An academic project by a team of 3 on how a RAG assistant can leak restricted documents.
 
@@ -187,6 +257,8 @@ An academic project by a team of 3 on how a RAG assistant can leak restricted do
 A platform that automates the management and reassignment of academic schedules, reducing conflicts and adding traceability to administrative processes.
 
 <!-- TODO: add your contribution and the repository link -->
+
+
 
 </td>
 <td width="50%" valign="top">
