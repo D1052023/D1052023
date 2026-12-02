@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263A55,60:8B7E64,100:D9E0DC&height=190&section=header&text=Oscar%20Andr%C3%A9s%20S%C3%A1nchez&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%C2%B7%20Red%20Team%20%C2%B7%20Web%20%26%20API%20Security&descSize=17&descAlignY=60" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263A55,60:8B7E64,100:D9E0DC&height=190&section=header&text=Oscar%20Andr%C3%A9s%20S%C3%A1nchez&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%C2%B7%20Red%20Team%20%C2%B7%20Web%20and%20API%20Security&descSize=17&descAlignY=60" alt="Header"/>
 
 <a href="https://github.com/D1052023">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8B7E64&center=true&vCenter=true&width=640&lines=Systems+Engineering+student;Focused+on+offensive+security;Recon+%C2%B7+Reverse+engineering+%C2%B7+AI+security" alt="Roles"/>
@@ -69,16 +69,12 @@ All my security work is academic, done in authorized environments with fictional
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=D1052023&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B7E64&icon_color=94A0AE&text_color=D9E0DC&count_private=true" alt="Stats"/>
-</td>
-<td align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D1052023&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B7E64&text_color=D9E0DC" alt="Top languages"/>
-</td>
-</tr>
-</table>
+<img src="https://streak-stats.demolab.com?user=D1052023&theme=dark&hide_border=true&background=0D1117&ring=8B7E64&fire=8B7E64&currStreakLabel=D9E0DC" alt="Streak" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=D1052023&theme=nord_dark" alt="Profile details" height="170"/>
+
+<br/>
+
+<img src="https://ghchart.rshah.org/8B7E64/D1052023" alt="Contribution chart" width="95%"/>
 
 </div>
 
