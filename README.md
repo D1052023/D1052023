@@ -9,11 +9,6 @@
 
 <br/>
 
-![Focus](https://img.shields.io/badge/focus-cybersecurity-263A55?style=flat-square)
-![Semester](https://img.shields.io/badge/8th%20semester-Systems%20Engineering-8B7E64?style=flat-square)
-![Location](https://img.shields.io/badge/Bogot%C3%A1-Colombia-212934?style=flat-square)
-![Looking](https://img.shields.io/badge/looking%20for-cybersecurity%20internship-1B5E4B?style=flat-square)
-
 </div>
 
 ---
@@ -22,10 +17,8 @@
 
 | | |
 |:--|:--|
-| **🎓 Education** | Systems Engineering, Escuela Colombiana de Ingeniería Julio Garavito (2022 – 2027) |
 | **🎯 Focus** | Cybersecurity: web reconnaissance, reverse engineering and security testing of AI-powered applications |
 | **🧱 Background** | Full Stack development with Java, Spring Boot, React and Node.js |
-| **🗣️ Languages** | Spanish (native) · English (basic) |
 | **🌱 Learning** | Penetration testing, LLM and RAG security, binary analysis |
 
 ---
@@ -54,15 +47,6 @@ I like to understand how systems break so I can help defend them. I come from so
 
 All my security work is academic, done in authorized environments with fictional data.
 
-### 🏅 Certifications
-
-| Issuer | Certificate | Year |
-|:--|:--|:--:|
-| **Cisco** | Introduction to Cybersecurity | 2026 |
-| **Cisco** | CCNA: Introduction to Networks | 2026 |
-| **Cisco** | Network Devices and Initial Configuration (22 h) | 2026 |
-| **Cisco** | IT Essentials | 2024 |
-
 ---
 
 ## 📊 GitHub activity
@@ -75,17 +59,6 @@ All my security work is academic, done in authorized environments with fictional
 <br/>
 
 <img src="https://ghchart.rshah.org/8B7E64/D1052023" alt="Contribution chart" width="95%"/>
-
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-oscar--andres--sanchez--porras-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oscar-andres-sanchez-porras)
-[![Email](https://img.shields.io/badge/Email-paco.andres03%40gmail.com-263A55?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paco.andres03@gmail.com)
 
 </div>
 
@@ -178,8 +151,6 @@ An academic project by a team of 3 on how a RAG assistant can leak restricted do
 A platform that automates the management and reassignment of academic schedules, reducing conflicts and adding traceability to administrative processes.
 
 <!-- TODO: add your contribution and the repository link -->
-
-
 
 </td>
 <td width="50%" valign="top">
